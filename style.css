@@ -1,0 +1,158 @@
+bodyul{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-size: 20px;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar{
+    background-color: white;
+    /* border: 2px solid black; */
+    padding: 8px 0px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 0px  3px ;
+    
+    
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 38px;
+}
+
+.nav-links li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a:hover {
+  color: lightblue;
+}
+.navbar{
+  padding: 15px 20px;
+}
+.left-links a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+.right-btn {
+   background: linear-gradient(to right, #6675f7, #57007b);
+  /* background-color: #007BFF;        */
+  color: white;                    
+  font-size: 20px;                 
+  width: 150px;                    
+  padding: 12px 20px;             
+  border: none;                    
+  border-radius: 8px;             
+  cursor: pointer;                 
+  box-shadow: 0 px 10px rgba(0, 0, 0, 0.15); 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.right-btn:hover {
+  background-color: #0056b3;       
+  transform: scale(1.05);   
+  /* margin-right: 15px;        */
+}
+.left-links a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+
+.container {
+  display: flex;
+  
+}
+
+.left-content {
+  float: left;
+  width: 50%;
+  padding: 20px;
+}
+
+.left-heading {
+  font-size: 45px;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #000;
+}
+
+/* Paragraph */
+.left-text {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(to right, #de4396, #0d1c9f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+/* Bold black text */
+.bold-black {
+  color: #000;
+  font-weight: bold;
+}
+
+/* Regular text */
+.regular {
+  color: #000;
+  font-weight: normal;
+}
+
+/* Button Style */
+.start-btn {
+  padding: 12px 28px;
+  font-size: 14px;
+  background-color: #3d63ea;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: #000;
+    
+  
+}
+
+.start-btn:hover {
+  transform: scale(1.07);
+}
+
+.body-container {
+  display: flex;
+  justify-content: center;
+  
+}
+.left-content{
+  padding-top: 60px;
+}
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+
